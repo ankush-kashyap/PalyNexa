@@ -1,0 +1,62 @@
+  <div class="swiper-slide">
+                <img src="./images/diablo-4-bg.jpeg" alt="diablo">
+                <div class="backscene"></div>
+                <div class="banner">
+                    <div class="left">
+                        <div class="features">
+                            <div class="rating">
+                                <span class="score">8.9</span>
+                                <div class="content">
+                                    <span class="subtitle">Lorem, ipsum.</span>
+                                    <h4>Awesome</h4>
+                                    <span>Lorem, ipsum.</span>
+                                </div>
+                            </div>
+                            <div class="pricing">
+                                <button class="add" onclick="addToList(3)">
+                                    <ion-icon name="add-outline"></ion-icon>
+                                </button>
+                                <div class="content">
+                                    <span class="subtitle">Lorem, ipsum.</span>
+                                    <h4>Order now</h4>
+                                    <span>Lorem, ipsum.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h1>diablo</h1>
+                    </div>
+                    <img src="./images/diablo-character.png" alt="">
+
+
+                    <div class="right">
+                        <ul class="description">
+                            <li>
+                                <h4>
+                                    <ion-icon name="checkmark-circle-outline"></ion-icon> Lorem, ipsum.
+                                </h4>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, molestias!
+                                </p>
+                            </li>
+                            <li>
+                                <h4>
+                                    <ion-icon name="checkmark-circle-outline"></ion-icon> Lorem, ipsum.
+                                </h4>
+                                <p>
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, molestias!
+                                </p>
+                            </li>
+                        </ul>
+
+                        <div class="trailer">
+                            <h2>Watch Game Trailer</h2>
+                            <iframe width="400" height="200" src="https://www.youtube.com/embed/Ro26B394ZBM"
+                                title="Diablo 4 Official Cinematic Release Date Trailer" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            </div> 
